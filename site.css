@@ -272,6 +272,7 @@ figcaption{font-size:15px;color:var(--soft);margin-top:12px}
 .duo .cut{grid-column:1/-1;background:radial-gradient(closest-side,rgba(74,112,146,.34),rgba(74,112,146,.16) 62%,transparent);filter:drop-shadow(0 3px 9px rgba(20,50,80,.34))}
 .chapters .duo .cut img{-webkit-mask:linear-gradient(#000 84%,transparent);mask:linear-gradient(#000 84%,transparent)}
 .chapters .duo>.mini{grid-column:2;grid-row:2;border-radius:18px;box-shadow:0 0 0 5px rgba(255,255,255,.8),0 14px 28px -12px rgba(14,36,51,.5)}
+.chapters .duo>.zoom:not(.mini){grid-column:1/-1;margin-bottom:12px}
 .duo figcaption{grid-column:1;grid-row:2;margin:0}
 @media(max-width:900px){
   .chapters li:first-child .what{display:block}
