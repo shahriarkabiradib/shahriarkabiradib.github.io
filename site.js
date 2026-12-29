@@ -22,7 +22,7 @@ const P=[
 const E=[
  ["Sep 2026 to now","Retail sales assistant","Big Pots and More, Auckland","Hold the keys, run the store alone, order stock across 1,000+ product variations, barcode deliveries and keep the CRM current. Best day $2,739 in sales."],
  ["Aug to Sep 2026, Dec 2026 to now","Face to face fundraiser","Legacy Endeavours and Surge Direct, Auckland","Sign up regular donors for Oxfam, Surf Life Saving NZ and World Vision on full day street shifts, 2 to 3 a shift against a daily target."],
- ["Aug to Oct 2026","Brand ambassador","Oppizi, Auckland","Promoted DoorDash and Uber on the street, booking and running my own shifts."],
+ ["Aug to Oct 2026","Brand ambassador","Oppizi, Auckland","Promoted DoorDash and Uber on the street. In a three hour shift I approached 800+ people to hand out 500 leaflets, and I booked and ran my own shifts."],
  ["2025","General banking intern","NRB Bank, Dhaka","Helped prepare credit appraisals, checked loan files against policy and cross checked card deliveries in end of day reports."],
  ["2022 to 2024","Maths and business tutor","self employed, Dhaka","Taught secondary students one on one, four evenings a week."],
  ["2022 to 2023","Retail sales assistant","Swapno Supermarket, Dhaka","Served 150+ shoppers a day, restocked and built campaign displays."],
