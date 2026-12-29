@@ -273,6 +273,8 @@ figcaption{font-size:15px;color:var(--soft);margin-top:12px}
 .chapters .duo .cut img{-webkit-mask:linear-gradient(#000 84%,transparent);mask:linear-gradient(#000 84%,transparent)}
 .chapters .duo>.mini{grid-column:2;grid-row:2;border-radius:18px;box-shadow:0 0 0 5px rgba(255,255,255,.8),0 14px 28px -12px rgba(14,36,51,.5)}
 .chapters .duo>.zoom:not(.mini){grid-column:1/-1;margin-bottom:12px}
+.duo .said{display:block;margin-top:8px}
+.said q{display:block;font-weight:600;color:var(--ink)}
 .duo figcaption{grid-column:1;grid-row:2;margin:0}
 @media(max-width:900px){
   .chapters li:first-child .what{display:block}
