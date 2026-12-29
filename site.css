@@ -252,9 +252,9 @@ nav .links a:hover,nav .links a[aria-current]{color:var(--ink)}
 .chapters li{border-radius:36px;display:grid;grid-template-columns:minmax(0,1fr);gap:18px clamp(24px,4vw,56px);padding:clamp(22px,3.4vw,44px);align-items:center}
 .chapters li.pic{grid-template-columns:minmax(0,1fr) minmax(0,400px);grid-template-rows:auto auto}
 .chapters .pic figure{grid-column:2;grid-row:1/3}
-.chapters li:nth-child(3){grid-template-columns:minmax(0,400px) minmax(0,1fr)}
-.chapters li:nth-child(3) figure{grid-column:1}
-.chapters li:nth-child(3)>div{grid-column:2}
+.chapters li.flip{grid-template-columns:minmax(0,400px) minmax(0,1fr)}
+.chapters li.flip figure{grid-column:1}
+.chapters li.flip>div{grid-column:2}
 .chapters li:first-child .what{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:10px clamp(24px,4vw,56px)}
 .pic .when{align-self:end}.pic .what{align-self:start}
 .when{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:baseline}
@@ -278,8 +278,8 @@ figcaption{font-size:15px;color:var(--soft);margin-top:12px}
 .duo figcaption{grid-column:1;grid-row:2;margin:0}
 @media(max-width:900px){
   .chapters li:first-child .what{display:block}
-  .chapters li.pic,.chapters li:nth-child(3){grid-template-columns:minmax(0,1fr);grid-template-rows:none}
-  .chapters .pic figure,.chapters li:nth-child(3) figure,.chapters li:nth-child(3)>div{grid-column:1;grid-row:auto}
+  .chapters li.pic,.chapters li.flip{grid-template-columns:minmax(0,1fr);grid-template-rows:none}
+  .chapters .pic figure,.chapters li.flip figure,.chapters li.flip>div{grid-column:1;grid-row:auto}
   .chapters figure{max-width:460px;width:100%}
 }
 @media(max-width:640px){
