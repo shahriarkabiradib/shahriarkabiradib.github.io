@@ -267,11 +267,12 @@ figcaption{font-size:15px;color:var(--soft);margin-top:12px}
 .chapters figure>.zoom{width:100%;border-radius:24px;box-shadow:0 0 0 6px rgba(255,255,255,.55),0 24px 44px -20px rgba(20,50,80,.5)}
 .chapters figure img{width:100%;transition:transform .7s var(--ease)}
 .chapters figure>.zoom:hover img{transform:scale(1.035)}
-.chapters .duo{position:relative}
-.duo .cut{border-radius:24px;background:radial-gradient(circle at 74% 20%,#e9f5ff,transparent 44%),linear-gradient(165deg,#a9d3f2,#3f83b8);overflow:hidden;aspect-ratio:4/4.7;display:flex;align-items:flex-end;justify-content:center;padding-top:18px;box-shadow:0 0 0 6px rgba(255,255,255,.55),0 24px 44px -20px rgba(20,50,80,.5)}
-.chapters .duo .cut img{width:auto;height:100%;max-width:none}
-.chapters .duo>.mini{position:absolute;right:-14px;bottom:26px;width:42%;border-radius:20px;box-shadow:0 0 0 5px rgba(255,255,255,.85),0 18px 34px -12px rgba(14,36,51,.55)}
-.duo figcaption{max-width:54%}
+/* the bank photo has no box: it stands on the glass itself, with a soft shadow so the white shirt keeps its edge */
+.chapters .duo{display:grid;grid-template-columns:minmax(0,1fr) 40%;gap:4px 18px;align-items:center}
+.duo .cut{grid-column:1/-1;background:radial-gradient(closest-side,rgba(74,112,146,.34),rgba(74,112,146,.16) 62%,transparent);filter:drop-shadow(0 3px 9px rgba(20,50,80,.34))}
+.chapters .duo .cut img{-webkit-mask:linear-gradient(#000 84%,transparent);mask:linear-gradient(#000 84%,transparent)}
+.chapters .duo>.mini{grid-column:2;grid-row:2;border-radius:18px;box-shadow:0 0 0 5px rgba(255,255,255,.8),0 14px 28px -12px rgba(14,36,51,.5)}
+.duo figcaption{grid-column:1;grid-row:2;margin:0}
 @media(max-width:900px){
   .chapters li:first-child .what{display:block}
   .chapters li.pic,.chapters li:nth-child(3){grid-template-columns:minmax(0,1fr);grid-template-rows:none}
@@ -281,7 +282,6 @@ figcaption{font-size:15px;color:var(--soft);margin-top:12px}
 @media(max-width:640px){
   .s-intro,.chapters li{border-radius:28px}
   #story .glass{-webkit-backdrop-filter:blur(14px) saturate(1.5);backdrop-filter:blur(14px) saturate(1.5)}
-  .chapters .duo>.mini{right:-6px}
 }
 
 /* more projects */
