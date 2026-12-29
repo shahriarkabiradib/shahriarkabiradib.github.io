@@ -48,7 +48,9 @@ const nz=n=>Math.round(n).toLocaleString("en-NZ");
  const allOrders=HOURS.reduce((a,h)=>a+h[1],0),allRev=817860,top=Math.max(...HOURS.map(h=>h[1]));
  const label=h=>(h>12?h-12:h)+(h<12?"am":"pm");
  let on=new Set([12,13,17,18,19]);
- box.innerHTML=HOURS.map(([h,o])=>`<button type="button" data-h="${h}" aria-pressed="false" aria-label="The hour from ${label(h)}, ${nz(o)} orders"><i style="height:${Math.max(1.5,o/top*100)}%"></i><span>${h>12?h-12:h}<em>${h<12?"am":"pm"}</em></span></button>`).join("");
+ box.innerHTML=HOURS.map(([h,o])=>`<button type="button" data-h="${h}" aria-pressed="false" aria-label="The hour from ${label(h)}, ${nz(o)} orders"><i></i><span>${h>12?h-12:h}<em>${h<12?"am":"pm"}</em></span></button>`).join("");
+ /* heights are set here, because the page blocks inline styles */
+ box.querySelectorAll("i").forEach((el,k)=>{el.style.height=Math.max(1.5,HOURS[k][1]/top*100)+"%"});
  function show(){
   let o=0,r=0;
   box.querySelectorAll("button").forEach(b=>{const h=+b.dataset.h,yes=on.has(h);b.setAttribute("aria-pressed",yes);if(yes){const row=HOURS.find(x=>x[0]===h);o+=row[1];r+=row[2]}});
