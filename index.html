@@ -10,16 +10,17 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://shahriarkabiradib.github.io/img/hero-1200.webp">
 <meta property="og:url" content="https://shahriarkabiradib.github.io/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2310282e'/%3E%3Cpath d='M6 21h20' stroke='%23f5c400' stroke-width='7' stroke-linecap='round'/%3E%3Ctext x='16' y='20' text-anchor='middle' font-family='Arial' font-weight='700' font-size='15' fill='%23fff'%3ESK%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#dfe7f2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e2433'/%3E%3Cpath d='M6 21h20' stroke='%23f5c400' stroke-width='7' stroke-linecap='round'/%3E%3Ctext x='16' y='20' text-anchor='middle' font-family='Arial' font-weight='700' font-size='15' fill='%23fff'%3ESK%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400..700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
 <a class="skip" href="#work">Skip to my work</a>
 
-<nav id="nav"><div class="wrap">
+<nav id="nav" aria-label="Main"><div class="bar">
  <a class="me" href="#top">Shahriar<span> Kabir Adib</span></a>
  <span class="links"><a href="#work">Work</a><a href="#story">Story</a><a href="#more">More projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></span>
  <a class="btn small" href="cv/Shahriar-Kabir-Adib-CV.pdf" download>Download CV</a>
@@ -33,21 +34,24 @@
  <div class="hero-text">
   <p class="tag">Open to a capstone internship from 25 January 2027</p>
   <h1><span class="rv">I check the numbers</span> <span class="rv">before a business</span> <span class="rv">leans on them.</span></h1>
-  <p class="sub">I'm Shahriar, a business analytics master's student in Auckland. I take raw sales and customer records, check them, and turn them into a short list of things a manager can change.</p>
-  <div class="cta">
+ </div>
+ <div class="dock">
+  <div class="intro">
+   <p class="sub">I'm Shahriar, a business analytics master's student in Auckland. I take raw sales and customer records, check them, and turn them into a short list of things a manager can change.</p>
+   <div class="cta">
    <a class="btn main" href="#work">See my work</a>
    <a class="btn" href="cv/Shahriar-Kabir-Adib-CV.pdf" download>Download CV</a>
    <a class="btn" href="#contact">Contact me</a>
   </div>
- </div>
-</header>
-
-<section class="proof" aria-label="My work in four figures"><div class="wrap">
+  </div>
+  <section class="proof" aria-label="My work in four figures"><div class="figs">
  <div><b data-n="5">5</b><span>projects with code, public on <a href="https://github.com/shahriarkabiradib">GitHub</a></span></div>
  <div><b data-n="21350">21,350</b><span>orders loaded, with 25 of 25 data checks passed</span></div>
  <div><b data-n="3000888">3,000,888</b><span>raw rows of supermarket sales, cleaned down to 394,740 for a forecast</span></div>
  <div><b data-n="1000" data-s="+">1,000+</b><span>product variations I order stock across at work</span></div>
 </div></section>
+ </div>
+</header>
 
 <main>
 <section id="work" class="band"><div class="wrap">
@@ -62,20 +66,22 @@
    <h3>Do promotions really lift supermarket sales?</h3>
    <p class="find"><mark>Promotion days sell 12% to 54% more than other days. Compared within the same store, month and weekday, the lift is 4.0% at best.</mark></p>
   </div>
-  <div class="stack" aria-label="Screenshots from the grocery report">
-   <button class="zoom c3" type="button" data-cap="Demand calendar page: weekday, payday and holiday effects"><img loading="lazy" src="img/grocery-calendar.webp" width="1013" height="534" alt="Power BI demand calendar page with weekday, payday and holiday effects and the ten biggest spike days"></button>
-   <button class="zoom c2" type="button" data-cap="Forecast page: error by family and the four week forecast"><img loading="lazy" src="img/grocery-forecast.webp" width="1013" height="503" alt="Power BI forecast page showing error by product family and the four week forecast with its range"></button>
-   <button class="zoom c1" type="button" data-cap="Demand overview page of the grocery report"><img loading="lazy" src="img/grocery-overview.webp" width="1441" height="775" alt="Power BI demand overview page with daily units sold, units by product family and average units by weekday"></button>
-  </div>
-  <div class="steps">
+  <div class="stage"><i class="orb o1"></i><i class="orb o2"></i><div class="frame">
+   <div class="reel" aria-label="Screenshots from the grocery report" tabindex="0" role="group">
+    <button class="zoom" type="button" data-cap="Demand overview page of the grocery report"><img loading="lazy" src="img/grocery-overview.webp" width="1441" height="775" alt="Power BI demand overview page with daily units sold, units by product family and average units by weekday"></button>
+    <button class="zoom" type="button" data-cap="Forecast page: error by family and the four week forecast"><img loading="lazy" src="img/grocery-forecast.webp" width="1013" height="503" alt="Power BI forecast page showing error by product family and the four week forecast with its range"></button>
+    <button class="zoom" type="button" data-cap="Demand calendar page: weekday, payday and holiday effects"><img loading="lazy" src="img/grocery-calendar.webp" width="1013" height="534" alt="Power BI demand calendar page with weekday, payday and holiday effects and the ten biggest spike days"></button>
+   </div>
+  </div></div>
+  <div class="steps glass">
    <div><h4>The question</h4><p>What should a grocery store order, when should it order, and which promotions are worth running? I used two years of daily sales from 54 supermarkets in Ecuador.</p></div>
    <div><h4>What I did</h4><p>A Python ETL cleans 3,000,888 raw rows down to 394,740 in a star schema, keeping two years and the top 10 product families. The forecast covers 51 of the 54 stores, because three opened too late to have enough history. I flagged 392 store days with no sales as closed, so they are never read as zero demand, and left the week after the 2016 earthquake out of training. The main results were then checked a second time in SQL.</p></div>
    <div><h4>What I found</h4><p>Promotions land on busy days and in busy stores, which is why they look so good. In one 28 day test my four week forecast missed by 14.3%, against 15.7% for repeating recent weeks. Cleaning products need the most safety stock, about two days of sales.</p></div>
    <div><h4>What it can't tell you</h4><p>The data has sales but no stock levels, so I can't see real stockouts. The promotion result is a like for like comparison and not a controlled test. In the forecast test, the model knew which items were on promotion and the simple baseline did not.</p></div>
   </div>
-  <div class="demo" id="promo">
+  <div class="demo glass" id="promo">
    <div class="d-head"><h4>Try it: switch from the raw numbers to a fair comparison</h4><p>Raw compares promotion days with other days. Like for like compares promotion days with other days in the same store, the same month and on the same weekday.</p></div>
-   <div class="presets" role="group" aria-label="Which comparison to show">
+   <div class="presets seg" role="group" aria-label="Which comparison to show">
     <button type="button" data-view="raw" aria-pressed="true">Raw numbers</button>
     <button type="button" data-view="fair" aria-pressed="false">Like for like</button>
    </div>
@@ -94,18 +100,20 @@
    <h3>Can a manager trust every number in the sales report?</h3>
    <p class="find"><mark>25 checks compare the warehouse with the raw till files, and all 25 pass. Revenue matches to the cent at $817,860.05.</mark></p>
   </div>
-  <div class="stack" aria-label="Screenshots from the sales report">
-   <button class="zoom c1" type="button" data-cap="Data quality page: all 25 checks pass"><img loading="lazy" src="img/pizza-quality.webp" width="1459" height="812" alt="Power BI data quality page listing the cleaning rules and 25 passed validation checks"></button>
-   <button class="zoom c2" type="button" data-cap="Peak trading page: orders by hour and weekday"><img loading="lazy" src="img/dash-peak.webp" width="1459" height="812" alt="Power BI page showing orders by hour and weekday, with lunch and dinner peaks"></button>
-   <button class="zoom c3" type="button" data-cap="Overview page of the sales report"><img loading="lazy" src="img/dash-overview.webp" width="1459" height="812" alt="Power BI overview page: $818K revenue, 21,350 orders and 49,574 pizzas sold, with charts by month, category and size"></button>
-  </div>
-  <div class="steps">
+  <div class="stage"><i class="orb o1"></i><i class="orb o2"></i><div class="frame">
+   <div class="reel" aria-label="Screenshots from the sales report" tabindex="0" role="group">
+    <button class="zoom" type="button" data-cap="Data quality page: all 25 checks pass"><img loading="lazy" src="img/pizza-quality.webp" width="1459" height="812" alt="Power BI data quality page listing the cleaning rules and 25 passed validation checks"></button>
+    <button class="zoom" type="button" data-cap="Peak trading page: orders by hour and weekday"><img loading="lazy" src="img/dash-peak.webp" width="1459" height="812" alt="Power BI page showing orders by hour and weekday, with lunch and dinner peaks"></button>
+    <button class="zoom" type="button" data-cap="Overview page of the sales report"><img loading="lazy" src="img/dash-overview.webp" width="1459" height="812" alt="Power BI overview page: $818K revenue, 21,350 orders and 49,574 pizzas sold, with charts by month, category and size"></button>
+   </div>
+  </div></div>
+  <div class="steps glass">
    <div><h4>The question</h4><p>A restaurant had a year of till data sitting in five raw files, and no report anyone could trust. I wanted a manager to open one page and know what to change.</p></div>
    <div><h4>What I did</h4><p>I wrote a four stage Python pipeline that reads the files, cleans them and loads a SQLite warehouse. One file used an older Windows encoding, so it is read on its own setting. Then 25 checks compare the warehouse with the raw files, and a six page Power BI report sits on top. The whole run takes about four seconds.</p></div>
    <div><h4>What I found</h4><p>With the numbers checked, the report points to three changes. Staff for two peaks, 12 to 2pm and 5 to 8pm, which bring in 55% of orders. Review the five weakest pizzas, which bring in 8.8% of revenue between them. Drop the XXL size, which sold 28 all year.</p></div>
    <div><h4>What I would check next</h4><p>This is public data from one US restaurant in 2015, so the answers belong to that shop. Only 28 orders came in after 11pm, so closing earlier is the next thing I would test.</p></div>
   </div>
-  <div class="demo" id="roster">
+  <div class="demo glass" id="roster">
    <div class="d-head"><h4>Try it: pick the hours you would roster extra staff</h4><p>Tap any hour to switch it on or off. The bars are the shop's real orders for 2015.</p></div>
    <div class="presets" role="group" aria-label="Quick picks">
     <button type="button" data-set="12,13,17,18,19">The two peaks</button>
@@ -130,18 +138,20 @@
    <p class="find"><mark>On a public sample, 8.9% of the applications the rules cleared were marked as bad credit, against 28.2% overall.</mark></p>
    <p class="note">A case study. Fernbrook Finance is a made up lender, and its process and rates are assumptions.</p>
   </div>
-  <div class="stack" aria-label="Diagrams from the lender case study">
-   <button class="zoom c3" type="button" data-cap="Sample results: how the rules sorted 4,454 applications"><img loading="lazy" src="img/lender-results.webp" width="1870" height="1122" alt="Chart: 8.9% of clear applications were marked as bad credit, 37.6% of those needing more questions and 44.3% of those without enough left"></button>
-   <button class="zoom c2" type="button" data-cap="The assumed current process, with rework marked"><img loading="lazy" src="img/lender-current.webp" width="2000" height="1028" alt="BPMN diagram of the assumed current process, with repeated work marked in red"></button>
-   <button class="zoom c1" type="button" data-cap="The redesigned affordability check"><img loading="lazy" src="img/lender-redesigned.webp" width="2000" height="1028" alt="BPMN diagram of the redesigned process: the loan system gathers and checks the figures, and the loan officer asks about open flags and makes the decision"></button>
-  </div>
-  <div class="steps">
+  <div class="stage"><i class="orb o1"></i><i class="orb o2"></i><div class="frame">
+   <div class="reel" aria-label="Diagrams from the lender case study" tabindex="0" role="group">
+    <button class="zoom" type="button" data-cap="The redesigned affordability check"><img loading="lazy" src="img/lender-redesigned.webp" width="2000" height="1028" alt="BPMN diagram of the redesigned process: the loan system gathers and checks the figures, and the loan officer asks about open flags and makes the decision"></button>
+    <button class="zoom" type="button" data-cap="The assumed current process, with rework marked"><img loading="lazy" src="img/lender-current.webp" width="2000" height="1028" alt="BPMN diagram of the assumed current process, with repeated work marked in red"></button>
+    <button class="zoom" type="button" data-cap="Sample results: how the rules sorted 4,454 applications"><img loading="lazy" src="img/lender-results.webp" width="1870" height="1122" alt="Chart: 8.9% of clear applications were marked as bad credit, 37.6% of those needing more questions and 44.3% of those without enough left"></button>
+   </div>
+  </div></div>
+  <div class="steps glass">
    <div><h4>The question</h4><p>In the assumed process, a loan officer types every expense into a spreadsheet and a team leader reviews every file. Easy and hard cases get the same effort.</p></div>
    <div><h4>What it covers</h4><p>The case study maps that process in BPMN and redesigns it around New Zealand's responsible lending rules. It has 21 requirements and 9 user stories with acceptance criteria, and the core check is coded in Python and run on 4,454 applications from a public dataset.</p></div>
    <div><h4>What it shows</h4><p>The rules sorted the sample in a sensible order. The system does the sums and the loan officer spends time on open flags. It never approves or declines anyone.</p></div>
    <div><h4>What it can't tell you</h4><p>The rules also flagged 41.1% of the sample for more questions, which is a lot of work, so they need tuning. The sample is from overseas and not from New Zealand customers.</p></div>
   </div>
-  <div class="demo" id="check">
+  <div class="demo glass" id="check">
    <div class="d-head"><h4>Try it: run the check on a made up applicant</h4><p>These are the figures from the worked example. Change any of them. All amounts are monthly, apart from the loan itself.</p></div>
    <form class="fields" id="loanForm" novalidate>
     <label for="f-steady">Steady income after tax<input id="f-steady" type="number" inputmode="decimal" min="0" step="50" value="4800"></label>
@@ -158,20 +168,22 @@
  </article>
 </div></section>
 
-<section id="story" class="band tint"><div class="wrap">
+<section id="story" class="band"><picture class="view"><source media="(max-width:760px)" srcset="img/hills-m.webp"><img loading="lazy" src="img/hills.webp" width="1600" height="1529" alt=""></picture><div class="wrap">
+ <div class="s-intro glass">
  <p class="eyebrow">My story</p>
  <h2>From customer calls in Dhaka to stock orders in Auckland</h2>
  <p class="lede">Most of my working life has been spent in front of customers. That is where I learned to explain numbers to people who do not care about numbers.</p>
+ </div>
  <ol class="chapters">
-  <li>
+  <li class="glass">
    <div class="when"><b>2021 to 2024</b><span>Dhaka</span></div>
    <div class="what">
     <h3>Phones, shelves and homework</h3>
     <p>I grew up in Dhaka. In 2021 I answered 100+ customer calls and emails a day for an ecommerce company, with a 95% positive feedback rating. After that I served 150+ shoppers a day at a supermarket, and taught maths and business to secondary students four evenings a week. All of it ran beside a business degree at Bangladesh University of Professionals.</p>
    </div>
   </li>
-  <li class="pic">
-   <div class="when"><b>2025</b><span>NRB Bank, Dhaka</span></div>
+  <li class="glass pic">
+   <div class="when"><b>Sep to Dec 2025</b><span>NRB Bank, Dhaka</span></div>
    <div class="what">
     <h3>The loan files</h3>
     <p>As a general banking intern I helped prepare credit appraisals and checked loan files against bank policy before they went any further. I also cross checked card deliveries in the end of day reports. That taught me how much a business leans on numbers someone has checked.</p>
@@ -182,7 +194,7 @@
     <figcaption>Dressed for the bank, and a stack of its chequebooks.</figcaption>
    </figure>
   </li>
-  <li class="pic">
+  <li class="glass pic">
    <div class="when"><b>2026</b><span>Auckland</span></div>
    <div class="what">
     <h3>A new city and a new field</h3>
@@ -191,7 +203,7 @@
    </div>
    <figure><button class="zoom" type="button" data-cap="In my Surf Life Saving NZ fundraiser bib"><img loading="lazy" src="img/fundraiser.webp" width="900" height="703" alt="Shahriar smiling in a yellow Surf Life Saving New Zealand fundraiser bib, one finger raised"></button><figcaption>In my Surf Life Saving NZ fundraiser bib.</figcaption></figure>
   </li>
-  <li class="pic">
+  <li class="glass pic">
    <div class="when"><b>Now</b><span>December 2026</span></div>
    <div class="what">
     <h3>Five projects, and ready for the next step</h3>
@@ -207,13 +219,13 @@
  <p class="eyebrow">More projects</p>
  <h2>The rest of what I have built and analysed</h2>
  <p class="lede">Solo and team work from my Master of Business Informatics in 2026. Each card gives the main finding and my part in it. Team work is marked.</p>
- <div class="chips" id="chips" role="group" aria-label="Filter projects"></div>
+ <div class="chips seg" id="chips" role="group" aria-label="Filter projects"></div>
  <div class="grid" id="grid"></div>
  <p class="more-row"><button type="button" class="btn" id="showMore">Show more projects</button></p>
 </div></section>
 
-<section id="experience" class="band tint"><div class="wrap two">
- <div>
+<section id="experience" class="band"><div class="wrap two">
+ <div class="panel glass">
   <p class="eyebrow">Experience</p>
   <h2>Where I have worked</h2>
   <div id="tl"></div>
@@ -221,7 +233,7 @@
   <div class="r"><span class="d">2026 to 2027</span><div><h4>Master of Business Informatics (Business Analytics)</h4><p>Yoobee Colleges, Auckland</p></div></div>
   <div class="r"><span class="d">2021 to 2025</span><div><h4>Bachelor of Business Administration (Management)</h4><p>Bangladesh University of Professionals</p></div></div>
  </div>
- <aside aria-labelledby="sk-h">
+ <aside class="panel glass" aria-labelledby="sk-h">
   <p class="eyebrow">Tools</p>
   <h2 id="sk-h">What I work with</h2>
   <dl class="sk">
@@ -236,9 +248,9 @@
 </div></section>
 </main>
 
-<section id="contact" class="band sea"><div class="wrap contact">
- <div class="c-photo"><img loading="lazy" src="img/portrait.webp" width="900" height="856" alt="Shahriar in a tan jacket on a beach, smiling at the camera"></div>
- <div>
+<section id="contact" class="band"><div class="contact">
+ <picture class="c-photo"><source media="(max-width:900px)" srcset="img/portrait.webp"><img loading="lazy" src="img/contact-wide.webp" width="2040" height="856" alt="Shahriar in a tan jacket on a beach, smiling at the camera"></picture>
+ <div class="c-card glass">
   <p class="eyebrow">Contact</p>
   <h2>Looking for a capstone intern?</h2>
   <ul class="facts">
