@@ -121,10 +121,11 @@ const nz=n=>Math.round(n).toLocaleString("en-NZ");
   const small=matchMedia("(max-width:700px)").matches;let seen=0;
   const list=P.filter(x=>cur==="All"?(all||(x.top&&++seen<=(small?3:6))):x.c===cur),rest=P.length-list.length;
   more.hidden=cur!=="All"||rest===0;more.textContent=`Show ${rest} more projects`;
-  grid.innerHTML=list.map(x=>`<article class="card glass"><div class="fig">${fig(x)}</div><div class="body"><p class="k">${esc(x.k)}</p><h3>${esc(x.h)}</h3><p class="f">${esc(x.f)}</p><p class="p">${esc(x.p)}</p>${x.link?`<a class="go" href="${esc(x.link[0])}">${esc(x.link[1])} <span aria-hidden="true">→</span></a>`:""}${(x.more||[]).map(m=>`<button class="go zoom-link" type="button" data-src="img/${m[0]}" data-cap="${esc(m[1])}" data-alt="${esc(m[2])}">${esc(m[1])} <span aria-hidden="true">→</span></button>`).join("")}<div class="t">${x.t.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div></article>`).join("");
+  /* every card stays in the page, and the ones not showing are hidden, so search engines can read them all */
+  grid.innerHTML=P.map(x=>`<article class="card glass"${list.includes(x)?"":" hidden"}><div class="fig">${fig(x)}</div><div class="body"><p class="k">${esc(x.k)}</p><h3>${esc(x.h)}</h3><p class="f">${esc(x.f)}</p><p class="p">${esc(x.p)}</p>${x.link?`<a class="go" href="${esc(x.link[0])}">${esc(x.link[1])} <span aria-hidden="true">→</span></a>`:""}${(x.more||[]).map(m=>`<button class="go zoom-link" type="button" data-src="img/${m[0]}" data-cap="${esc(m[1])}" data-alt="${esc(m[2])}">${esc(m[1])} <span aria-hidden="true">→</span></button>`).join("")}<div class="t">${x.t.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div></article>`).join("");
  }
  chips.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.c;try{localStorage.setItem("pf-cat",cur)}catch(err){}draw();b.scrollIntoView({block:"nearest",inline:"center",behavior:calm?"auto":"smooth"})});
- more.addEventListener("click",()=>{const n=grid.children.length;all=true;draw();const c=grid.children[n];if(c){const f=c.querySelector("button,a");if(f)f.focus({preventScroll:true})}});
+ more.addEventListener("click",()=>{const n=[...grid.children].findIndex(c=>c.hidden);all=true;draw();const c=grid.children[n];if(c){const f=c.querySelector("button,a");if(f)f.focus({preventScroll:true})}});
  draw();
  const job=r=>`<div class="r"><span class="d">${esc(r[0])}</span><div><h4>${esc(r[1])}<span>, ${esc(r[2])}</span></h4><p>${esc(r[3])}</p></div></div>`;
  /* on phones the three oldest jobs fold away, and they are in My story too */

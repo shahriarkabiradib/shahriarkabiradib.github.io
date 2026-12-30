@@ -404,3 +404,7 @@ h1,h2,h3,.edu-h,.d-head h4,nav .me,.figs b,.num b,.out,.verdict,.praise blockquo
 nav .me{letter-spacing:-.015em}
 .out small,.out span{font-family:var(--font);letter-spacing:0}
 @media (max-width:350px){.figs b{font-size:24px}nav .me{font-size:15px}}
+.card[hidden]{display:none}
+.lost{max-width:640px;margin:0 auto;padding:22vh 24px 60px;text-align:center}
+.lost h1{font-size:clamp(36px,6vw,60px)}
+.lost p{margin-top:20px}
